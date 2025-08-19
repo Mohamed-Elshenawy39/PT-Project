@@ -1,0 +1,11 @@
+#ifndef ADD_SWITCH_ACTION_H
+#define ADD_SWITCH_ACTION_H
+#include "Actions/Action.h"
+class SwitchToPLayModeAction :  public Action
+{
+public:
+	SwitchToPLayModeAction(ApplicationManager* pApp);
+	virtual void ReadActionParameters();
+	virtual void Execute();
+};
+#endif 
